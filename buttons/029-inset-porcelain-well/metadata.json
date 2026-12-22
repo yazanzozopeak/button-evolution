@@ -1,0 +1,39 @@
+{
+  "id": "029-inset-porcelain-well",
+  "number": 29,
+  "name": "Inset porcelain well",
+  "category": "3D & Physical",
+  "author": "adamgiebl",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_good-mouse-67.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_good-mouse-67.html",
+      "sha256": "742f1ce42408c63d345f2be6196eb3caa192c9d491bfa45987a0706d23b30421"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Shallow grayscale indent lacks definition",
+  "improvements": [
+    "Ceramic retaining frame",
+    "Dark copy and inset material mark",
+    "Concavity deepens on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "neumorphism, button "
+}

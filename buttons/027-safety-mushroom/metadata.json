@@ -1,0 +1,39 @@
+{
+  "id": "027-safety-mushroom",
+  "number": 27,
+  "name": "Safety mushroom",
+  "category": "3D & Physical",
+  "author": "NguyenHaiNam24082000",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/NguyenHaiNam24082000_nervous-insect-23.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/NguyenHaiNam24082000_nervous-insect-23.html",
+      "sha256": "dbd357a2822b7eeefd345beb4d499a05bae07c8454bbabbb0bcddaf9f0aa89e4"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Hazard surround dominates the giant square",
+  "improvements": [
+    "Compact red molded mushroom",
+    "Hazard flange masked to rim",
+    "Physical travel separate from flange design"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "skeuomorphism, button, emergency "
+}

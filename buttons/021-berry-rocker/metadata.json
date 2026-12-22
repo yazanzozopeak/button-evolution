@@ -1,0 +1,39 @@
+{
+  "id": "021-berry-rocker",
+  "number": 21,
+  "name": "Berry rocker",
+  "category": "3D & Physical",
+  "author": "njesenberger",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/njesenberger_thin-owl-11.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/njesenberger_thin-owl-11.html",
+      "sha256": "b121e6fac37ff6623efde857340eb65fb8806703009a1d3e0085f487ae477feb"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin flat red face, depth mostly appears in interaction",
+  "improvements": [
+    "Molded rocker silhouette",
+    "Inner bevel and status notch",
+    "Push equal to sidewall depth"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "skeuomorphism, 3d, button, active, css, btn "
+}

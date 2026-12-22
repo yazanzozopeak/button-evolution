@@ -1,0 +1,39 @@
+{
+  "id": "024-iridescent-slab",
+  "number": 24,
+  "name": "Iridescent slab",
+  "category": "3D & Physical",
+  "author": "Spacious74",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_helpless-tiger-55.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_helpless-tiger-55.html",
+      "sha256": "4c8d2d87e86bb6c81d495edddf17db0aef050a51cc6375bbe12144de2334ecf5"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin rainbow rim with little chassis depth",
+  "improvements": [
+    "Anodized dual-layer rim",
+    "Longer specular tick",
+    "Five-pixel physical chassis press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "3d, button, realistic, code, social media, neo "
+}

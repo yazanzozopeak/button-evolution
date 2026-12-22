@@ -1,0 +1,44 @@
+{
+  "id": "030-candy-green-lever",
+  "number": 30,
+  "name": "Candy green lever",
+  "category": "3D & Physical",
+  "author": "Louis-Olivier Brassard",
+  "source_repository": "loup-brun/buttons",
+  "source_commit": "5b44621dcd82dbff924398f4fd12a780a8012112",
+  "source_url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source-index.html",
+      "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+      "sha256": "ac570cab1d4bf8de477261faa2c596811fe888d03b1094c18152f91c88dae1d8"
+    },
+    {
+      "path": "original/source-main.css",
+      "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/main.css",
+      "sha256": "627399653c894beaa103229a03a9395dab2ca785d9b94e0228c1d854372adbc4"
+    }
+  ],
+  "preview_conversion": "Exact original HTML and CSS files preserved; preview extracts the primary button for gamma, preserves its wrapper and omits remote font import.",
+  "original_weaknesses": "Original candy has weak white contrast, generic pill",
+  "improvements": [
+    "Distinct lever geometry and candy rivet",
+    "Enamel highlight and dark lettering",
+    "Five-pixel green plinth compression"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "gamma"
+}

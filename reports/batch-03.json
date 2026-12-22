@@ -1,0 +1,188 @@
+{
+  "batch": 3,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "021-berry-rocker",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 160,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 141.109375,
+          "height": 57,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "022-porcelain-saddle",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 160,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 117.578125,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "023-tilted-graphite",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 108.49674224853516,
+          "height": 75.5237808227539,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 138.62462615966797,
+          "height": 76.16329956054688,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "024-iridescent-slab",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 146.453125,
+          "height": 61,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 132.890625,
+          "height": 59,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "025-ceramic-blue-cap",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 144.582275390625,
+          "height": 52.109649658203125,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 125.46875,
+          "height": 57,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "026-winter-tram",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 152.53125,
+          "height": 64.78125,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 133.53125,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "027-safety-mushroom",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 104,
+          "height": 104,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 132,
+          "height": 84,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "028-ivory-return-key",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 84.64126586914062,
+          "height": 61.9871826171875,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 131.6059799194336,
+          "height": 66.23233032226562,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "029-inset-porcelain-well",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 160.03125,
+          "height": 55,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 142.171875,
+          "height": 55,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "030-candy-green-lever",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 83.453125,
+          "height": 34.3125,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 119.109375,
+          "height": 46,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}

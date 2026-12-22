@@ -1,0 +1,39 @@
+{
+  "id": "028-ivory-return-key",
+  "number": 28,
+  "name": "Ivory return key",
+  "category": "3D & Physical",
+  "author": "r7chardgh",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_stale-wombat-66.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_stale-wombat-66.html",
+      "sha256": "7b340a49df7667e67809a73d0b843f944ca46bc89c3d1d74e8c055bb4b29a1c0"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Tiny isometric key and diagonal word",
+  "improvements": [
+    "Wider beveled return key",
+    "Return arrow and bottom material ridge",
+    "Press follows diagonal depth"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "3d, button, keyboard style "
+}

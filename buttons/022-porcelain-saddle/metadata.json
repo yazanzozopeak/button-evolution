@@ -1,0 +1,39 @@
+{
+  "id": "022-porcelain-saddle",
+  "number": 22,
+  "name": "Porcelain saddle",
+  "category": "3D & Physical",
+  "author": "faxriddin20",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/faxriddin20_tall-kangaroo-61.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/faxriddin20_tall-kangaroo-61.html",
+      "sha256": "ed0b11200e2f4f836016eae391b4cd41fa6168bbb9705ff20798963fb19e9ec1"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "White on gray is weak; floating blur",
+  "improvements": [
+    "Ceramic saddle geometry",
+    "Dark reading plane with cap and base",
+    "Defined travel and recessed state"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, neumorphism, 3d, minimalist, button "
+}

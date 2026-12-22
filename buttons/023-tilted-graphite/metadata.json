@@ -1,0 +1,39 @@
+{
+  "id": "023-tilted-graphite",
+  "number": 23,
+  "name": "Tilted graphite",
+  "category": "3D & Physical",
+  "author": "seyed-mohsen-mousavi",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/seyed-mohsen-mousavi_bitter-snail-5.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/seyed-mohsen-mousavi_bitter-snail-5.html",
+      "sha256": "12419958f736a6320ba4461fbb1d87b33083533dd9aaa5b450dc9092094aa1bd"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Blurred tilted block lacks readable defined edge",
+  "improvements": [
+    "Asymmetric bevel and exposed side face",
+    "Specular graphite seam",
+    "Diagonal physical travel"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "3d, black, button, dark, shadow, rotate, box-shadow "
+}

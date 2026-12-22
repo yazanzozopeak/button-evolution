@@ -1,0 +1,6 @@
+.be-025-ceramic-blue-cap{box-sizing:border-box;appearance:none;display:inline-flex;align-items:center;justify-content:center;position:relative;isolation:isolate;min-height:44px;min-width:44px;max-width:100%;touch-action:manipulation;cursor:pointer;user-select:none;transition:transform .18s,box-shadow .18s,background .18s;color:inherit;padding:14px 27px;border:1px solid #1645b6;border-radius:4px 4px 12px 12px;background:linear-gradient(178deg,#e7f0ff,#548afe 6%,#1943cf 47%,#235ddf 78%,#1231a5);color:white;font:840 20px system-ui;box-shadow:0 5px #123086,0 11px 13px #24418950,inset 0 2px #b6d1ff}
+.be-025-ceramic-blue-cap .be-label{position:relative;z-index:1;pointer-events:none;overflow-wrap:anywhere}
+.be-025-ceramic-blue-cap::before{content:"";position:absolute;inset:4px;border:1px solid #abc9ff65;border-radius:2px 2px 8px 8px}.be-025-ceramic-blue-cap:hover{filter:brightness(1.12)}.be-025-ceramic-blue-cap:active{transform:translateY(5px);box-shadow:inset 0 3px 8px #0e247f}
+.be-025-ceramic-blue-cap::before,.be-025-ceramic-blue-cap::after{pointer-events:none}
+.be-025-ceramic-blue-cap:focus-visible{outline:3px solid #136bd6;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.be-025-ceramic-blue-cap,.be-025-ceramic-blue-cap::before,.be-025-ceramic-blue-cap::after,.be-025-ceramic-blue-cap *{animation:none!important;transition:none!important}}
