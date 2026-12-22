@@ -1,0 +1,39 @@
+{
+  "id": "001-prismatic-capsule",
+  "number": 1,
+  "name": "Prismatic capsule",
+  "category": "Neon & Glow",
+  "author": "BurgiSimon",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_strange-hound-0.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_strange-hound-0.html",
+      "sha256": "d9bb671a30609835a275bce6874d53ce2d6d1ff0c7c5708f168b739513af0849"
+    }
+  ],
+  "original_weaknesses": "White halo blurs the border, little material definition, weak press.",
+  "improvements": [
+    "Chrome optical bands and inner rim",
+    "A controlled moving glint",
+    "Pressed casing compression"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "flashy, 3d, white, gradient, button, hover, smooth, neon "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "003-ion-latch",
+  "number": 3,
+  "name": "Ion latch",
+  "category": "Neon & Glow",
+  "author": "BurgiSimon",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_wonderful-seahorse-35.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_wonderful-seahorse-35.html",
+      "sha256": "a4b5227572f78ee1be1e63515c52befe511ad04c9c3303809217cc0d117ffecb"
+    }
+  ],
+  "original_weaknesses": "Neutral rectangle, no clear latch or green resting material.",
+  "improvements": [
+    "Asymmetric latch shape",
+    "Ribbed LED grip",
+    "Four-pixel physical travel"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "simple, green, gradient, button, glow, html, css, click animation "
+}

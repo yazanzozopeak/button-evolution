@@ -1,0 +1,1 @@
+const b=document.querySelector(".be-008-phosphor-copy");b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("Button Evolution");b.querySelector(".be-label").textContent="Copied";setTimeout(()=>b.querySelector(".be-label").textContent="Copy",950)}catch{b.querySelector(".be-label").textContent="Copy unavailable"}});

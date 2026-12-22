@@ -1,0 +1,39 @@
+{
+  "id": "006-aurora-sign-up",
+  "number": 6,
+  "name": "Aurora sign-up",
+  "category": "Neon & Glow",
+  "author": "zanina-yassine",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/zanina-yassine_perfect-penguin-77.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/zanina-yassine_perfect-penguin-77.html",
+      "sha256": "fd900e1d463cb7c01728dbecd111c7ac647b5201217772201c659b87907ed005"
+    }
+  ],
+  "original_weaknesses": "Faint gray word and hidden bottom light make CTA unclear.",
+  "improvements": [
+    "Defined bottom optical arc",
+    "Directional lens badge and rounded shell",
+    "Motion and press states independent of the label"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "blue, minimalist, gradient, button, hover, rounded, dark, glow "
+}

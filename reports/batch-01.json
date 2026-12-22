@@ -1,0 +1,187 @@
+{
+  "count": 10,
+  "browser": "Actual Chromium local refreshed environment",
+  "checks": [
+    {
+      "id": "001-prismatic-capsule",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 165.77764129638672,
+          "height": 43,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 139.765625,
+          "height": 46,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "002-crimson-interlock",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 130,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 121.984375,
+          "height": 44,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "003-ion-latch",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 103.578125,
+          "height": 42,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 135.484375,
+          "height": 47.59375,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "004-signal-brackets",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 117.15625,
+          "height": 54,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 114.1875,
+          "height": 46,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "005-halo-power",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 136.73076629638672,
+          "height": 43,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 128,
+          "height": 44,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "006-aurora-sign-up",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 132,
+          "height": 42.900001525878906,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 144.140625,
+          "height": 57,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "007-night-orbit",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 144,
+          "height": 48,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 123.359375,
+          "height": 46.796875,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "008-phosphor-copy",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 120,
+          "height": 45,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 106.125,
+          "height": 44,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "009-mirror-tube",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 211.1875,
+          "height": 56,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 165,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    },
+    {
+      "id": "010-rose-filament",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 100.796875,
+          "height": 44.59375,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 140,
+          "height": 47.59375,
+          "rendered": true
+        }
+      ],
+      "evolved_buttons": "44px min/focus/click/reduced-motion verified"
+    }
+  ],
+  "previous_QA": "Prior complete gallery browser test passed before executor reset; this file reports only regenerated evidence."
+}

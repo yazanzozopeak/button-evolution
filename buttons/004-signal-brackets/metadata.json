@@ -1,0 +1,39 @@
+{
+  "id": "004-signal-brackets",
+  "number": 4,
+  "name": "Signal brackets",
+  "category": "Neon & Glow",
+  "author": "Dashrath-Sharma",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_wet-zebra-95.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_wet-zebra-95.html",
+      "sha256": "2c9794a9f7451ee1ced40c88e1edb666f3605b2ba1e102de4e8494b2549f68f6"
+    }
+  ],
+  "original_weaknesses": "Floating corners and low red contrast hide clickable area.",
+  "improvements": [
+    "Defined dark enclosure",
+    "Coherent perimeter corner rails",
+    "Lighter terminal typography and pressed fill"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "button, hover, glow, code, border, box "
+}

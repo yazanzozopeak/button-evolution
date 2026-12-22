@@ -1,0 +1,39 @@
+{
+  "id": "010-rose-filament",
+  "number": 10,
+  "name": "Rose filament",
+  "category": "Neon & Glow",
+  "author": "mayurd8862",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_bad-newt-60.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_bad-newt-60.html",
+      "sha256": "a91808c29097a54a56c9e391616cc143b2108867dcbdcd02a68eb9ed8155ff11"
+    }
+  ],
+  "original_weaknesses": "Heavy surrounding pink glow competes with the sign itself.",
+  "improvements": [
+    "Focused top filament and tapered lower housing",
+    "Visible lower indicator extends on hover",
+    "Pressed material recesses without flash"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "neon, #button "
+}

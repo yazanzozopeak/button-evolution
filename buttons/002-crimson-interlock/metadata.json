@@ -1,0 +1,39 @@
+{
+  "id": "002-crimson-interlock",
+  "number": 2,
+  "name": "Crimson interlock",
+  "category": "Neon & Glow",
+  "author": "hamoode-taha-04",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/hamoode-taha-04_red-cobra-61.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/hamoode-taha-04_red-cobra-61.html",
+      "sha256": "ea7189647437b70f03a680ce62e0eaf06a4cbbc706c561a179133986bb374b2f"
+    }
+  ],
+  "original_weaknesses": "Neutral until hover, intense red glow obscures action, tiny target.",
+  "improvements": [
+    "Resting danger chassis and cut-corner silhouette",
+    "A trapped X badge and status rail",
+    "Badge rotation and press travel"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "flashy, red, button, glow, delete, click, box-shadow, buttons "
+}

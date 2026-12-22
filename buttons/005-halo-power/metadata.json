@@ -1,0 +1,39 @@
+{
+  "id": "005-halo-power",
+  "number": 5,
+  "name": "Halo power",
+  "category": "Neon & Glow",
+  "author": "umairmanzoor1143",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/umairmanzoor1143_cuddly-jellyfish-95.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/umairmanzoor1143_cuddly-jellyfish-95.html",
+      "sha256": "ab2d7f22b72f0561ce04472890b59001cb164c4e2b092ef04ca6f9f174a0f557"
+    }
+  ],
+  "original_weaknesses": "White rectangular rest state does not indicate persistent power.",
+  "improvements": [
+    "Independent halo ring and power stem",
+    "Indigo illuminated module and reactive bloom",
+    "Real ARIA pressed toggle and tactile compression"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "loading, button, on, off, glow, circle, rotate, click "
+}

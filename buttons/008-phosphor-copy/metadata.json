@@ -1,0 +1,39 @@
+{
+  "id": "008-phosphor-copy",
+  "number": 8,
+  "name": "Phosphor copy",
+  "category": "Neon & Glow",
+  "author": "vinodjangid07",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_stale-hound-2.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_stale-hound-2.html",
+      "sha256": "e59569ea266e095489d50d7ac8472cf624c28e6c9b9523a49bc35e43c9e9faf4"
+    }
+  ],
+  "original_weaknesses": "Tiny glyph and flat gray surface weaken control.",
+  "improvements": [
+    "Terminal chassis with separately layered icon",
+    "Two sheets lift independently",
+    "Actual copy feedback and accurate failure state"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "button, neon, copy, hover effect "
+}

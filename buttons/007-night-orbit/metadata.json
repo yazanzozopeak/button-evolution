@@ -1,0 +1,39 @@
+{
+  "id": "007-night-orbit",
+  "number": 7,
+  "name": "Night orbit",
+  "category": "Neon & Glow",
+  "author": "Bartek1238462",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Bartek1238462_dry-parrot-99.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Bartek1238462_dry-parrot-99.html",
+      "sha256": "9ae19cef73afecb70f155511bc2fd29bb8b53fc289960a740b7485d586245fe3"
+    }
+  ],
+  "original_weaknesses": "Black resting capsule hides neon character.",
+  "improvements": [
+    "Always-visible conic perimeter",
+    "Secondary dashed orbital outline",
+    "Pressed core keeps boundary visible"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "button, hover, neon, hover effect "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "009-mirror-tube",
+  "number": 9,
+  "name": "Mirror tube",
+  "category": "Neon & Glow",
+  "author": "John-CFO",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/John-CFO_green-rabbit-93.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/John-CFO_green-rabbit-93.html",
+      "sha256": "94e63f4ec4edeacef629537b74c8e829504a24e37cc0c2e1ce8b467b48822445"
+    }
+  ],
+  "original_weaknesses": "Heavy outline and duplicated mirrored label compete for attention.",
+  "improvements": [
+    "Angled metal rim and split optical band",
+    "Controlled reflected light, no duplicated words",
+    "Physical response lowers the reflection"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize",
+    "delight"
+  ],
+  "background": "#191b28",
+  "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+  "original_tags": "button, glow, reflection "
+}

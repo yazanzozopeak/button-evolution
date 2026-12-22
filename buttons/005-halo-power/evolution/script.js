@@ -1,0 +1,1 @@
+const b=document.querySelector(".be-005-halo-power");b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>b.setAttribute("aria-pressed",String(b.getAttribute("aria-pressed")!=="true")));
