@@ -1,0 +1,188 @@
+{
+  "batch": 8,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "071-purple-circuit-gate",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 122.765625,
+          "height": 54,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 119.421875,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "072-arcade-ignition",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 123.265625,
+          "height": 49,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 131.796875,
+          "height": 55,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "073-retro-cartridge",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 155.484375,
+          "height": 49,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 141.640625,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "074-hazard-race-pedal",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 201.99962615966797,
+          "height": 56.49803161621094,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 154.3357162475586,
+          "height": 56.55524444580078,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "075-voxel-console",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 131.03125,
+          "height": 56,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 162.828125,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "076-spectral-terminal",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 150,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 147.0625,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "077-warp-conduit",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 175,
+          "height": 55,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 138.109375,
+          "height": 53,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "078-crosshair-launch",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 135.796875,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 147.65625,
+          "height": 55,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "079-glitch-split",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 102.921875,
+          "height": 41.65625,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 135.671875,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "080-pixel-blue-relay",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 75.546875,
+          "height": 44,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 151.421875,
+          "height": 55,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}

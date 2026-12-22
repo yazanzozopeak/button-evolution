@@ -1,0 +1,39 @@
+{
+  "id": "078-crosshair-launch",
+  "number": 78,
+  "name": "Crosshair launch",
+  "category": "Cyberpunk & Gaming",
+  "author": "Cevorob",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cevorob_serious-shrimp-82.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cevorob_serious-shrimp-82.html",
+      "sha256": "5c9e00af6bb485b42e3c15065f0b0a4c5c110f6e7767099f198352b0246e3b23"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin expanding crosshair frame changes silhouette on hover and can obscure focus affordance.",
+  "improvements": [
+    "Layered target sight with visible static crosshair",
+    "Chiseled pale casing and deliberate game typography",
+    "Target ring contracts on hover while click moves physical face"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, game, crosshair "
+}

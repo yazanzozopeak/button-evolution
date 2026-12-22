@@ -1,0 +1,49 @@
+{
+  "id": "080-pixel-blue-relay",
+  "number": 80,
+  "name": "Pixel blue relay",
+  "category": "Cyberpunk & Gaming",
+  "author": "B.C.Rikko",
+  "source_repository": "nostalgic-css/NES.css",
+  "source_commit": "b1cc9944aae3274461c747d7ad1cab31df45e78c",
+  "source_url": "https://github.com/nostalgic-css/NES.css/blob/b1cc9944aae3274461c747d7ad1cab31df45e78c/docs/script.js",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source-docs.js",
+      "url": "https://github.com/nostalgic-css/NES.css/blob/b1cc9944aae3274461c747d7ad1cab31df45e78c/docs/script.js",
+      "sha256": "6b3d371a469a79d54d04a5a57ee83168a04f2b1b55cf0cba78075bee6fde4e7b"
+    },
+    {
+      "path": "original/source-buttons.scss",
+      "url": "https://github.com/nostalgic-css/NES.css/blob/b1cc9944aae3274461c747d7ad1cab31df45e78c/scss/elements/buttons.scss",
+      "sha256": "21c5cb306fe86a8e010df39b67eba9d168a883afe89ccf0b92b20d69968da1a2"
+    },
+    {
+      "path": "original/compiled-v2.3.0.css",
+      "url": "https://unpkg.com/nes.css@2.3.0/css/nes.min.css",
+      "sha256": "c0b52769a408118ac6ca92d8940e77dba8ab92e97809c43658484f81ea83b756"
+    }
+  ],
+  "preview_conversion": "Pinned docs and SCSS preserved; separate preview uses compiled official NES.css v2.3.0.",
+  "original_weaknesses": "NES primary has a recognizable hard-pixel silhouette; the generic block lacks an action/status cue and stronger physical contrast.",
+  "improvements": [
+    "Retained pixel-style blue frame with stepped double edge",
+    "Contrasting amber relay indicator adds arcade affordance",
+    "Step-motion illumination and reversed keycap edges on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "pixel console"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "076-spectral-terminal",
+  "number": 76,
+  "name": "Spectral terminal",
+  "category": "Cyberpunk & Gaming",
+  "author": "isfandiyor132",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/isfandiyor132_witty-falcon-39.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/isfandiyor132_witty-falcon-39.html",
+      "sha256": "5ece4b6e321d682df2b7397b49c4b616478e87d6f78a21ed1604fbca8152fcc6"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Rapid continuous hue rotation can distract; the bright flat frame has little dimensionality.",
+  "improvements": [
+    "Chiseled spectral bevel encloses charcoal readout",
+    "Separate square data indicator with legible static colors",
+    "One discrete indicator rotation, then inset active pressure"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, hover, square, neon, futuristic "
+}

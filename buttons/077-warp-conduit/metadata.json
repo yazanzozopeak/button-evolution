@@ -1,0 +1,39 @@
+{
+  "id": "077-warp-conduit",
+  "number": 77,
+  "name": "Warp conduit",
+  "category": "Cyberpunk & Gaming",
+  "author": "flxderdev",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/flxderdev_fast-treefrog-50.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/flxderdev_fast-treefrog-50.html",
+      "sha256": "ceb8fd0c76bd4c93591c69fee502b8755172216a3341610642e657c7ab97f943"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "The original conventional gradient pill relies on moving background colors and diffuse glow.",
+  "improvements": [
+    "Twisted conduit silhouette with serialized light trace",
+    "High-contrast typography against a deep-violet core",
+    "Finite diagonal pulse and compact press; no looping animation"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "gradient, button, modern, futuristic "
+}

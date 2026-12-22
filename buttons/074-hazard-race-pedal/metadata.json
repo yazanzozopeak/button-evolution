@@ -1,0 +1,39 @@
+{
+  "id": "074-hazard-race-pedal",
+  "number": 74,
+  "name": "Hazard race pedal",
+  "category": "Cyberpunk & Gaming",
+  "author": "VashonG",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_rotten-frog-52.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_rotten-frog-52.html",
+      "sha256": "83f63e46df1541203e87f20dc31e1ac7a63d5917546e682272fbe18fdda3b76b"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "A heavy continuous glare competes with the label during the tilt.",
+  "improvements": [
+    "Racing pedal perspective with a distinct checker-edge panel",
+    "High-contrast chevron signal and stationary reading area",
+    "Single springy pedal tilt on hover and deliberate downward travel"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "flashy, button, game, 3d button, shimmer, cred, neopop "
+}

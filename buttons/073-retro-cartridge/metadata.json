@@ -1,0 +1,39 @@
+{
+  "id": "073-retro-cartridge",
+  "number": 73,
+  "name": "Retro cartridge",
+  "category": "Cyberpunk & Gaming",
+  "author": "TanimMahbub",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/TanimMahbub_selfish-goat-90.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/TanimMahbub_selfish-goat-90.html",
+      "sha256": "a31683a2d3e43f5f6d7fc96ae2e67f0a8555f35d7f2ed67cc0bf893b5b4976fa"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Flat orange box offers little arcade character beyond a square shadow.",
+  "improvements": [
+    "Stepped cartridge housing with dark ribbed vent",
+    "Cream pixel-like uppercase with a chamfered opposite edge",
+    "Vent lights under hover; physical cartridge travels to its docking edge"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "simple, button, shadow, retro, click, click effect, box-shadow "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "071-purple-circuit-gate",
+  "number": 71,
+  "name": "Purple circuit gate",
+  "category": "Cyberpunk & Gaming",
+  "author": "Dashrath-Sharma",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_popular-cobra-99.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_popular-cobra-99.html",
+      "sha256": "4f4544cc3459f814d601567b3dd704c91e31db27a36b4c8285b09a880c331fca"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "The clipped transparent parallelogram hides rails until hover, and its long delays postpone feedback.",
+  "improvements": [
+    "Futuristic circuit gate visible at rest",
+    "Opposing violet brackets and unskewed label improve reading",
+    "Instant border travel and compressed illuminated state"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, active, neon, futuristic, animated, border, advanced, transparent "
+}

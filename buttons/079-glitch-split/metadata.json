@@ -1,0 +1,39 @@
+{
+  "id": "079-glitch-split",
+  "number": 79,
+  "name": "Glitch split",
+  "category": "Cyberpunk & Gaming",
+  "author": "r7chardgh",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_shaggy-octopus-89.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_shaggy-octopus-89.html",
+      "sha256": "ec2e732f40b6bb8bb7e25f1b2b171cef01a4076e0335cdfef86676aa5cc49b3a"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Infinite shaking and repeated color shifts undermine readability and can be uncomfortable.",
+  "improvements": [
+    "Offset cyan and rose channel edges are static at rest",
+    "Dark scanline texture and stable white type",
+    "Single channel separation on hover with decisive pressed offset; no flashing"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, hover, glitch "
+}
