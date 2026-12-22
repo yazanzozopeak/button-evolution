@@ -1,0 +1,39 @@
+{
+  "id": "092-carbon-mode-switch",
+  "number": 92,
+  "name": "Carbon mode switch",
+  "category": "Modern SaaS",
+  "author": "ZiyadOuamna",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ZiyadOuamna_hungry-penguin-18.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ZiyadOuamna_hungry-penguin-18.html",
+      "sha256": "e5d4efc7cabff6986693ffdfc130e722a2c197e61c43456ea7820579e608eb49"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Strong aqua hover competes with oversized gray labeling and shift in scale",
+  "improvements": [
+    "Dual-material carbon tile anchors a clear mode control",
+    "Inset ceramic disk provides a legible state cue with constrained movement",
+    "Local pressed-state toggle and independent reversible disk"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, active, like, dark, light, shadow, modern, click "
+}

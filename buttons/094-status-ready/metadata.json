@@ -1,0 +1,39 @@
+{
+  "id": "094-status-ready",
+  "number": 94,
+  "name": "Status ready",
+  "category": "Modern SaaS",
+  "author": "AyuuLima",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AyuuLima_modern-wasp-21.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AyuuLima_modern-wasp-21.html",
+      "sha256": "8cc4657087fffd0dba2ef45c6ce99c38f64cd16995a77238aa6c09ce60c0be1c"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Forty-pixel black tile relies on broad surrounding gradient effect",
+  "improvements": [
+    "Solid dark-green equipment casing with defined recessed lamp",
+    "Status bloom stays bounded inside the lamp",
+    "Clear 48+ touch target and tactile pressure with logical emphasis"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, material design, neumorphism, animation, gradient, button "
+}

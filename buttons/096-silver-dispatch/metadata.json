@@ -1,0 +1,39 @@
+{
+  "id": "096-silver-dispatch",
+  "number": 96,
+  "name": "Silver dispatch",
+  "category": "Modern SaaS",
+  "author": "Cobp",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cobp_wet-mayfly-67.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cobp_wet-mayfly-67.html",
+      "sha256": "bb342401b992c8e87ac217365226f8d9fbe016a7cfdb406ea5103a3cfc4c5f26"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Single rounded shell does not strongly separate the paper plane from label",
+  "improvements": [
+    "Precision-milled silver plate with sidewall",
+    "Paper-plane silhouette in an independent blue icon panel",
+    "Plane lifts diagonally on hover and retracts with physical press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "material design, 3d, button, rounded, light "
+}

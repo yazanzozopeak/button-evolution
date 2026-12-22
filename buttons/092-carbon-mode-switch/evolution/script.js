@@ -1,0 +1,1 @@
+const b=document.querySelector(".be-092-carbon-mode-switch");b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{const t=b.getAttribute("aria-pressed")==="true";b.setAttribute("aria-pressed",String(!t));});

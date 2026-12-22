@@ -1,0 +1,39 @@
+{
+  "id": "099-azure-inline-action",
+  "number": 99,
+  "name": "Azure inline action",
+  "category": "Modern SaaS",
+  "author": "Wlidha09",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Wlidha09_neat-bird-56.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Wlidha09_neat-bird-56.html",
+      "sha256": "1c2f7ffb875ef08c4f2e28f1a10226760c48baa87105cff7bcf573ce13cc660e"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Outline-only SVG effect offers little emphasis when not hovered",
+  "improvements": [
+    "Asymmetric azure action surface with stable white typography",
+    "Progressive bottom rule echoes the original outline animation",
+    "Directional arrow slides in existing space; press recesses the body"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, hover, modern, animated "
+}

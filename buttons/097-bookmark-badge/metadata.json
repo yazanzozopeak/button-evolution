@@ -1,0 +1,39 @@
+{
+  "id": "097-bookmark-badge",
+  "number": 97,
+  "name": "Bookmark badge",
+  "category": "Modern SaaS",
+  "author": "vinodjangid07",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_heavy-badger-29.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_heavy-badger-29.html",
+      "sha256": "23c7d08778d29b2f76082336b1861be36bfb18ba4b055c405ca61cb4b00cdcc3"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Small pill has a tiny bookmark and no retained saved state",
+  "improvements": [
+    "Fitted indigo flag with notched silhouette and readable label",
+    "Visible retained selection and aria-pressed on actual local toggle",
+    "Flag tracks vertically on hover, preserving touch spacing"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, save, hover effect, click effect, bookmark "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "093-green-document-submit",
+  "number": 93,
+  "name": "Green document submit",
+  "category": "Modern SaaS",
+  "author": "mi-series",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_wicked-sloth-7.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_wicked-sloth-7.html",
+      "sha256": "95a40834ceb92ed30fe683381c493e23b2836aca78a60c112f2906b4e7ab10cc"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Playful tilted plate and handwritten font can be unclear for business actions",
+  "improvements": [
+    "Elevated green plinth with separately defined white document plate",
+    "Compact check cell and orderly sans-serif label",
+    "Hover levels the plate and press recesses the surface"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, material design, 3d, green, minimalist, button, click, btn "
+}

@@ -1,0 +1,188 @@
+{
+  "batch": 10,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "091-porcelain-access",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 103.203125,
+          "height": 45.1875,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 146.75,
+          "height": 58,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "092-carbon-mode-switch",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 124.53125,
+          "height": 53,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 143.046875,
+          "height": 61,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "093-green-document-submit",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 152.91543579101562,
+          "height": 52.921142578125,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 133.9639892578125,
+          "height": 59.577598571777344,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "094-status-ready",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 120,
+          "height": 40,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 143.578125,
+          "height": 55,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "095-terminal-dispatch",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 171.125,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 209.375,
+          "height": 62,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "096-silver-dispatch",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 189.0625,
+          "height": 68,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 202.484375,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "097-bookmark-badge",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 100,
+          "height": 40,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 111.046875,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "098-slate-command",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 120,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 152.421875,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "099-azure-inline-action",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 150,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 162.40625,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "100-developer-notebook",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 208.546875,
+          "height": 56,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 219.234375,
+          "height": 60,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}

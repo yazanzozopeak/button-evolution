@@ -1,0 +1,39 @@
+{
+  "id": "091-porcelain-access",
+  "number": 91,
+  "name": "Porcelain access",
+  "category": "Modern SaaS",
+  "author": "elijahgummer",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_sweet-rabbit-5.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_sweet-rabbit-5.html",
+      "sha256": "9b19b5fb6adc1def6320265da0081b244606462ec1eb96ef8a3f93a78d2784cc"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Neutral molded rectangle lacks a directional access affordance",
+  "improvements": [
+    "Ceramic cap with graduated molded rim",
+    "Separate raised arrow key gives directional cue and improves geometry",
+    "Key depresses independently on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, login, 3d, button, modern, click effect "
+}

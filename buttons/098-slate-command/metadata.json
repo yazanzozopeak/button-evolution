@@ -1,0 +1,39 @@
+{
+  "id": "098-slate-command",
+  "number": 98,
+  "name": "Slate command",
+  "category": "Modern SaaS",
+  "author": "Kabak",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Kabak_unlucky-treefrog-77.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Kabak_unlucky-treefrog-77.html",
+      "sha256": "87a8ac72d7aa62b3f3c0d9aeb39eb13e96644a1856cb3d97cf62b1040f7663ad"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Dim gray copy is low contrast against the dark command surface",
+  "improvements": [
+    "Slate command chassis with clear bright monospaced type",
+    "Fitted return key renders physical hierarchy instead of extra glow",
+    "Separate key travel and realistic shell compression"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, dark, modern, sleek "
+}

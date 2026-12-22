@@ -1,0 +1,39 @@
+{
+  "id": "095-terminal-dispatch",
+  "number": 95,
+  "name": "Terminal dispatch",
+  "category": "Modern SaaS",
+  "author": "Rudra1725",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rudra1725_splendid-fish-19.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rudra1725_splendid-fish-19.html",
+      "sha256": "62594005fc2fdc3d62ccce6d844d1cbce0f1516e556d58c3a444e14a79b57305"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Simple greater-than character and white inset shadow look like unstyled terminal UI",
+  "improvements": [
+    "Carved ivory prompt cell separates command from content",
+    "Status tick and quiet edge establish a dispatch hierarchy",
+    "Prompt advances on hover while press gives tangible feedback"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "simple, material design, 3d, button, hover, active "
+}
