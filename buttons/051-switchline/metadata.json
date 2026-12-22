@@ -1,0 +1,39 @@
+{
+  "id": "051-switchline",
+  "number": 51,
+  "name": "Switchline",
+  "category": "Animated Hover",
+  "author": "gharsh11032000",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_pink-elephant-19.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_pink-elephant-19.html",
+      "sha256": "6c011ad8d9c528311f2b2f51bc6376dae653eba8ce1983a6a54eb5744a043fd6"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Transparent idle state hides action and staggered timings delay feedback",
+  "improvements": [
+    "Visible framed blue rail from idle state",
+    "Fast left-to-right directional fill with stable typography",
+    "Trailing line pivots and compressed press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "animation, button, animated, hover effect, simple button, hover button, button hover effect  "
+}

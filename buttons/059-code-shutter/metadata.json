@@ -1,0 +1,39 @@
+{
+  "id": "059-code-shutter",
+  "number": 59,
+  "name": "Code shutter",
+  "category": "Animated Hover",
+  "author": "vinodjangid07",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_average-pig-54.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_average-pig-54.html",
+      "sha256": "3e4424619a48c8fdf63c4871e26626a189641c9377145581eaf330cc1b2265f5"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Text disappears at rest and width change causes surrounding layout movement",
+  "improvements": [
+    "Terminal casing and full legible text persist at rest",
+    "Opening purple code braces retain recognizable identity",
+    "Fixed envelope and inset pressure feedback"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "animation, black, button, code, hover effect "
+}

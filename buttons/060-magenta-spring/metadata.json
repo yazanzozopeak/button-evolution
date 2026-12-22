@@ -1,0 +1,39 @@
+{
+  "id": "060-magenta-spring",
+  "number": 60,
+  "name": "Magenta spring",
+  "category": "Animated Hover",
+  "author": "Rodrypaladin",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_short-wasp-25.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_short-wasp-25.html",
+      "sha256": "a0e5b66c843189a13a8924bd0b09e67663b79b83249ff9852ce5dc254cb0775e"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Five pixel monocolor border and slab base flatten the spring effect",
+  "improvements": [
+    "Asymmetric sculpted housing",
+    "Distinct coiled spring icon compresses instead of generic color shift",
+    "Sidewall folds on pressure with stable readable type"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, animation, purple, pink, button, click, css, click animation "
+}

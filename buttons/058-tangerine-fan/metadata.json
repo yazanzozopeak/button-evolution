@@ -1,0 +1,39 @@
+{
+  "id": "058-tangerine-fan",
+  "number": 58,
+  "name": "Tangerine fan",
+  "category": "Animated Hover",
+  "author": "Progee45",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Progee45_lucky-turkey-67.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Progee45_lucky-turkey-67.html",
+      "sha256": "d09d52bf8991730edec6093aea19bd161806f924766ba9f5428283aff1aec467"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Flat orange pill uses vague diagonal shimmer, weak white-label contrast",
+  "improvements": [
+    "Clipped hinge-end silhouette in saturated orange",
+    "Visible circular directional fan with expanding shape",
+    "Deepened dark orange and compact press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "orange, button, animated, hover effect, fancy "
+}

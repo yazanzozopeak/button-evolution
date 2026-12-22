@@ -1,0 +1,39 @@
+{
+  "id": "054-sky-carriage",
+  "number": 54,
+  "name": "Sky carriage",
+  "category": "Animated Hover",
+  "author": "Deri-Kurniawan",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_helpless-insect-19.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_helpless-insect-19.html",
+      "sha256": "791fe77090625714b98a9e1bdc05a1d7062a7b033f86aef3fd0b588e58914baf"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Hover scales the whole capsule and moving fill hides the track at rest",
+  "improvements": [
+    "Visible inset carriage track with rounded shell",
+    "Local blue carriage expands instead of layout scaling",
+    "High contrast label and bounded compression"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, hover, click, slide, hover effect, hover button, button hover effect  "
+}

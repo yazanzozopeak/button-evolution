@@ -1,0 +1,39 @@
+{
+  "id": "053-wave-basin",
+  "number": 53,
+  "name": "Wave basin",
+  "category": "Animated Hover",
+  "author": "Deri-Kurniawan",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_moody-cat-79.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_moody-cat-79.html",
+      "sha256": "10a4cc2adb3e60a45da1c95a92f40dfd3f42a162da9788f6c0b3f4c1e3a928f7"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Perpetual spin and 1200ms sweeping fill generate unnecessary movement",
+  "improvements": [
+    "Raised translucent basin with solid dark blue copy",
+    "Rising tide bounded to lower silhouette, no perpetual rotation",
+    "Wave glyph lifts while body presses into base"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "blue, button, hover, smooth, hover effect, hoverme, hover button, button hover effect  "
+}

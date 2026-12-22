@@ -1,0 +1,39 @@
+{
+  "id": "056-festival-hinge",
+  "number": 56,
+  "name": "Festival hinge",
+  "category": "Animated Hover",
+  "author": "estefaniarizzo",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/estefaniarizzo_dull-donkey-18.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/estefaniarizzo_dull-donkey-18.html",
+      "sha256": "d4e0f2a9d1b6c0b201dc6f9f4e1c3f4eec0ff6c9f50be0ae9d92dada5fdf41ed"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "White text over shifting bright gradient and aggressive 45-degree active rotation compromise readability",
+  "improvements": [
+    "Pastel multicolor calibrated against dark ink",
+    "Paired translucent hinged wings rotate toward center",
+    "Steady plinth and vertical physical press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, click, animated, css effect, multicolor, hover button, 3d button "
+}

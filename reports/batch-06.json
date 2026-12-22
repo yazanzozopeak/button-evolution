@@ -1,0 +1,188 @@
+{
+  "batch": 6,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "051-switchline",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 194.40625,
+          "height": 54.71875,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 191.046875,
+          "height": 53,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "052-ink-curtain",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 189.65625,
+          "height": 56,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 187.046875,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "053-wave-basin",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 163.1875,
+          "height": 52,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 169.140625,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "054-sky-carriage",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 154.671875,
+          "height": 42,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 178.1875,
+          "height": 53,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "055-violet-concierge",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 189.625,
+          "height": 51,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 171.015625,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "056-festival-hinge",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 200,
+          "height": 40,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 174,
+          "height": 51,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "057-greeting-rail",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 200,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 154,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "058-tangerine-fan",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 117.015625,
+          "height": 45,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 141.640625,
+          "height": 55,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "059-code-shutter",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 45,
+          "height": 45,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 119,
+          "height": 47,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "060-magenta-spring",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 127.828125,
+          "height": 53,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 133.515625,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}
