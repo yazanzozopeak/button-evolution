@@ -1,0 +1,39 @@
+{
+  "id": "042-ink-seal",
+  "number": 42,
+  "name": "Ink seal",
+  "category": "Minimal & Luxury",
+  "author": "RichestsoftSukhbir",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/RichestsoftSukhbir_big-liger-46.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/RichestsoftSukhbir_big-liger-46.html",
+      "sha256": "42fdc92ef5b9fa0234e8d65c147546dde7b4fb01973e90b9430eb723429193df"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Generic pill fill and spreading circle dilute the original black/white editorial identity",
+  "improvements": [
+    "Double stitched seal rim",
+    "Serif editorial type on warm paper",
+    "Controlled inkwell fill and tactile compression"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, minimalist, white, black, button, hover, hover effect, hover button "
+}

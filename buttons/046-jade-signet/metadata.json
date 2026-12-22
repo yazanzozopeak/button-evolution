@@ -1,0 +1,39 @@
+{
+  "id": "046-jade-signet",
+  "number": 46,
+  "name": "Jade signet",
+  "category": "Minimal & Luxury",
+  "author": "AhSiber",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AhSiber_great-gecko-98.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AhSiber_great-gecko-98.html",
+      "sha256": "170482bae9260e497b3a15e7f31ddeceafeafdeedaf86b9922b5ac5d4f26b030"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin green rectangular border and instantaneous flat fill provide little material depth",
+  "improvements": [
+    "Ivory signet silhouette with asymmetric corners",
+    "Inset jade diamond and engraved edge",
+    "Stable green ink with shape-led fill and press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, minimalist, button "
+}

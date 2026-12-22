@@ -1,0 +1,44 @@
+{
+  "id": "050-forest-stamp",
+  "number": 50,
+  "name": "Forest stamp",
+  "category": "Minimal & Luxury",
+  "author": "Louis-Olivier Brassard",
+  "source_repository": "loup-brun/buttons",
+  "source_commit": "5b44621dcd82dbff924398f4fd12a780a8012112",
+  "source_url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source-index.html",
+      "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+      "sha256": "ac570cab1d4bf8de477261faa2c596811fe888d03b1094c18152f91c88dae1d8"
+    },
+    {
+      "path": "original/source-main.css",
+      "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/main.css",
+      "sha256": "627399653c894beaa103229a03a9395dab2ca785d9b94e0228c1d854372adbc4"
+    }
+  ],
+  "preview_conversion": "Exact original HTML and CSS files preserved; preview extracts the primary button for sigma, preserves its wrapper and omits remote font import.",
+  "original_weaknesses": "Green-on-bright-green contrast and heavy drop shadow weaken readability",
+  "improvements": [
+    "Deep forest ink on pale textured stamp",
+    "Double perimeter ring with editorial type",
+    "Bottom stamp rule and flattened press retain original button weight"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "sigma"
+}

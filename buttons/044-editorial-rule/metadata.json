@@ -1,0 +1,39 @@
+{
+  "id": "044-editorial-rule",
+  "number": 44,
+  "name": "Editorial rule",
+  "category": "Minimal & Luxury",
+  "author": "MuhammadHasann",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_happy-cobra-7.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_happy-cobra-7.html",
+      "sha256": "013dafeac5ac93bc23c88e73ae0959d4bd7eab42ebb3b3089d018bdb94b7961c"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Opening icon changes width, shifting the text; no stable directional marker",
+  "improvements": [
+    "Stable diamond lead ornament",
+    "Fine serif hierarchy and editorial rule",
+    "Underline extends independently with no text shift"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "simple, icon, minimalist, button "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "047-indigo-lapel",
+  "number": 47,
+  "name": "Indigo lapel",
+  "category": "Minimal & Luxury",
+  "author": "mi-series",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_terrible-sheep-85.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_terrible-sheep-85.html",
+      "sha256": "f3f3920a0c9934f7b981c18f683307d6298e22a8c94d995a6b89d24ec87e9d1a"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Entire panel flips away and makes contrast depend on animation timing",
+  "improvements": [
+    "Tailored asymmetric indigo silhouette",
+    "Permanent blush folded lapel accent",
+    "Lapel flips while main typography stays legible, followed by contained press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "minimalist, button, minimal "
+}

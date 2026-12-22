@@ -1,0 +1,39 @@
+{
+  "id": "041-obsidian-invitation",
+  "number": 41,
+  "name": "Obsidian invitation",
+  "category": "Minimal & Luxury",
+  "author": "McHaXYT",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/McHaXYT_fresh-turkey-35.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/McHaXYT_fresh-turkey-35.html",
+      "sha256": "b61084cd25f504423441be801a7495fa72ec7f4ee64f862e8f05ecf4084fcca5"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Free indication is subordinate gray inline text; flat casing and generic lift provide weak affordance",
+  "improvements": [
+    "Distinct inset warm free badge, visually separated without changing label rhythm",
+    "Obsidian beveled chassis and hairline casing seam",
+    "Independent badge travel and recessed press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "simple, minimalist, white, black, button, dark, light, modern "
+}

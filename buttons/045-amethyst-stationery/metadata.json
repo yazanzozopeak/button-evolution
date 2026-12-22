@@ -1,0 +1,39 @@
+{
+  "id": "045-amethyst-stationery",
+  "number": 45,
+  "name": "Amethyst stationery",
+  "category": "Minimal & Luxury",
+  "author": "ercnersoy",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ercnersoy_good-fly-51.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ercnersoy_good-fly-51.html",
+      "sha256": "12c3d70e6a05226c0cc0c5547a07b21e3c89a89fb0475d6f1b7ad240626e81c1"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Slow 900ms hard-edge bar and accent emerging underneath feel blocky",
+  "improvements": [
+    "Letterpress stationery surface with violet ink",
+    "Printed registration corners and offset shadow",
+    "Short diagonal press and fast baseline extension"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, purple, minimalist, button "
+}
