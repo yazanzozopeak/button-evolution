@@ -1,0 +1,188 @@
+{
+  "batch": 7,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "061-submit-stamp",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 90,
+          "height": 40,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 125,
+          "height": 44,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "062-violet-boarding-pass",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 244.22697830200195,
+          "height": 58,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 161.0042495727539,
+          "height": 60.22399139404297,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "063-premium-talisman",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 200,
+          "height": 40,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 172.71875,
+          "height": 46,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "064-pro-activation",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 113.375,
+          "height": 30,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 181,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "065-download-track",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 140,
+          "height": 45,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 146.21875,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "066-petal-purchase",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 174.640625,
+          "height": 48.375,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 150.59375,
+          "height": 51,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "067-violet-viewing-lens",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 193.390625,
+          "height": 63,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 165.25,
+          "height": 51,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "068-document-dock",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 100.6875,
+          "height": 42,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 111.296875,
+          "height": 51,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "069-slate-transfer",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 123.28125,
+          "height": 48,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 154.21875,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "070-transfer-frame",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 178.09375,
+          "height": 52,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 177.390625,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}

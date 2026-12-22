@@ -1,0 +1,39 @@
+{
+  "id": "062-violet-boarding-pass",
+  "number": 62,
+  "name": "Violet boarding pass",
+  "category": "E-commerce & CTA",
+  "author": "btongheng",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/btongheng_blue-bobcat-63.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/btongheng_blue-bobcat-63.html",
+      "sha256": "e4018f8ec18844c5a9c0eeb4161274b5a6878d78344873097e74d0c0f95cc711"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "A large skew distorts the label and active letter spacing causes layout jitter.",
+  "improvements": [
+    "Oblique ticket outline with upright typography",
+    "Perforated tear-off arrow separates action from decoration",
+    "Ticket tab pulls on hover and plinth compresses on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, purple, button, download, sign-up, social media, html, css "
+}

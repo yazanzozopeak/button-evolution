@@ -1,0 +1,39 @@
+{
+  "id": "065-download-track",
+  "number": 65,
+  "name": "Download track",
+  "category": "E-commerce & CTA",
+  "author": "Tsiangana",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Tsiangana_rude-wolverine-12.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Tsiangana_rude-wolverine-12.html",
+      "sha256": "b6bc5d73965b44203654d92f07ea70945e7cff8663a333455334406e0686cc81"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Hover simulates 100% completion without transferring a file, and the thick white outline is indistinct on light surfaces.",
+  "improvements": [
+    "No fabricated transfer progress; stable download label",
+    "Red-pink track and embedded chevron compartment focus attention",
+    "Single traveling indicator and recessed pressure state"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, gradient, button, download, hover effect "
+}

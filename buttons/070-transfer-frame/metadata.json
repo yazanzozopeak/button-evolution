@@ -1,0 +1,39 @@
+{
+  "id": "070-transfer-frame",
+  "number": 70,
+  "name": "Transfer frame",
+  "category": "E-commerce & CTA",
+  "author": "mrhyddenn",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mrhyddenn_tricky-baboon-12.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mrhyddenn_tricky-baboon-12.html",
+      "sha256": "d72e82a1fd5a8aa15b70c9c5680b4a8e1efd4314dc8806d34a8379a83ff3ead7"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin decorative outer lines require extra vertical layout space; the stacked hover curtain makes the action look cramped.",
+  "improvements": [
+    "Steel bracket face with a readable high-contrast stable label",
+    "Clear arrow compartment and compact surrounding frame",
+    "Brackets retract and pressing moves the entire transfer assembly"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, download "
+}

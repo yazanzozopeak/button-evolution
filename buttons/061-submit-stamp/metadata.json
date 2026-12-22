@@ -1,0 +1,39 @@
+{
+  "id": "061-submit-stamp",
+  "number": 61,
+  "name": "Submit stamp",
+  "category": "E-commerce & CTA",
+  "author": "Sujanthapast0",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Sujanthapast0_shy-impala-90.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Sujanthapast0_shy-impala-90.html",
+      "sha256": "0b290a8960404be0b0507a76986bfc9fab06981bd1cbeb3c9e100fa2999f806b"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "The 90\u00d740 white control has a low-weight action label and a success message attached to focus rather than a completed form submission.",
+  "improvements": [
+    "Raised cobalt stamp and clearly separated reading plane",
+    "Fitted tick rolls forward on hover without substituting an unverified success message",
+    "Three-pixel compression gives a tactile submit affordance"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": ""
+}

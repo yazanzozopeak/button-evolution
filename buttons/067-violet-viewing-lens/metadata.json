@@ -1,0 +1,39 @@
+{
+  "id": "067-violet-viewing-lens",
+  "number": 67,
+  "name": "Violet viewing lens",
+  "category": "E-commerce & CTA",
+  "author": "barisdogansutcu",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/barisdogansutcu_wet-otter-24.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/barisdogansutcu_wet-otter-24.html",
+      "sha256": "89995e026e443035667f68fc158e0aa2a4e32b2dcc6faf04a1e482f50bf5e0be"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Hover swaps a view action for a shop action; visual motion should not unexpectedly change its meaning.",
+  "improvements": [
+    "Sculpted violet-gold eye lens stays semantically consistent",
+    "Separate iris and dark rim add optical depth",
+    "Lens aperture enlarges subtly while the body presses"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, hover, shop "
+}

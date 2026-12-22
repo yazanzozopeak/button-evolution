@@ -1,0 +1,39 @@
+{
+  "id": "066-petal-purchase",
+  "number": 66,
+  "name": "Petal purchase",
+  "category": "E-commerce & CTA",
+  "author": "joe-watson-sbf",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/joe-watson-sbf_ordinary-turtle-50.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/joe-watson-sbf_ordinary-turtle-50.html",
+      "sha256": "5edfece521ff4b8cb3c45ca57f3925f79019cc8320e05ee9aa0efb291aa3a6a5"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "White text over a pale gradient is low contrast; replacing the purchase label with invented stock levels on hover is misleading.",
+  "improvements": [
+    "Petal-like asymmetrical shopping silhouette",
+    "Dark readable type and cranberry arrow tab",
+    "Stable purchase text with non-deceptive petal movement and push feedback"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "gradient, button, hover, shop "
+}

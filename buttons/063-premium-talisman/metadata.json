@@ -1,0 +1,39 @@
+{
+  "id": "063-premium-talisman",
+  "number": 63,
+  "name": "Premium talisman",
+  "category": "E-commerce & CTA",
+  "author": "vinodjangid07",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_brave-treefrog-18.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_brave-treefrog-18.html",
+      "sha256": "0beca8d396aa29977095b3e9e5c3d8de82006389187e7045dd0ee888705f65ff"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Gold gradient dominates the original, while its loose crown and uppercase lettering reduce refinement and the height is only 40px.",
+  "improvements": [
+    "Crown cut into a physical inset jewel",
+    "Warm engraved serif and champagne metal bezel",
+    "Faceted jewel turns while the gold body sinks on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "gradient, button, hover effect, gold, golden effect , subscribe, premium "
+}
