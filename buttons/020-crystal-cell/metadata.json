@@ -1,0 +1,39 @@
+{
+  "id": "020-crystal-cell",
+  "number": 20,
+  "name": "Crystal cell",
+  "category": "Glassmorphism",
+  "author": "SanthoshSJ-Dev",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/SanthoshSJ-Dev_slimy-lionfish-25.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/SanthoshSJ-Dev_slimy-lionfish-25.html",
+      "sha256": "e395f8947be291759b1a8fde081b887e613b520ec684c68a5e62b6e361522a24"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Overlaid glass stripes obscure label and battery geometry",
+  "improvements": [
+    "Simplified refractive shell",
+    "Segmented cell and separate terminal",
+    "Segment illumination with physical press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "glassmorphism, button, colorful, battery "
+}

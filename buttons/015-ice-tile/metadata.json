@@ -1,0 +1,39 @@
+{
+  "id": "015-ice-tile",
+  "number": 15,
+  "name": "Ice tile",
+  "category": "Glassmorphism",
+  "author": "akshat-patel28",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/akshat-patel28_grumpy-lizard-55.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/akshat-patel28_grumpy-lizard-55.html",
+      "sha256": "00eede23881893fb4dbc717bf3798cef5a3ba56f2ac75653feae8639c89ef76f"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Square glass hides its rear color and lacks a shaped facet",
+  "improvements": [
+    "Carved asymmetric tile",
+    "Visible rotating ice facet",
+    "Independent recessed pressure"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "glassmorphism, button, square, css, hover effect, css effect, hover button "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "019-aqua-aperture",
+  "number": 19,
+  "name": "Aqua aperture",
+  "category": "Glassmorphism",
+  "author": "MuhammadHasann",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_tough-tiger-78.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_tough-tiger-78.html",
+      "sha256": "a423032c231e950cfa6aeb28a81982093c32169282d8ebb595cc1ee2c8202143"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Passive border glint; generic cyan pill",
+  "improvements": [
+    "Optical aperture",
+    "Asymmetric hinge profile",
+    "Lens blooms and enclosure depresses"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "simple, glassmorphism, blue, button, shadow "
+}

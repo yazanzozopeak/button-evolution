@@ -1,0 +1,39 @@
+{
+  "id": "011-sapphire-lens",
+  "number": 11,
+  "name": "Sapphire lens",
+  "category": "Glassmorphism",
+  "author": "Dashrath-Sharma",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_chatty-tiger-70.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_chatty-tiger-70.html",
+      "sha256": "17a9aa1587679ac04294529913686dec11a224d4b1f76ff7d62b7d2659d55c02"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Two equal rounded frames lack distinct lens depth",
+  "improvements": [
+    "Asymmetric inset lens",
+    "Defined specular line",
+    "Deepening physical press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "glassmorphism, flashy, button, shadow, glow, border, box-shadow, buttons "
+}

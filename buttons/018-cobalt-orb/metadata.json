@@ -1,0 +1,39 @@
+{
+  "id": "018-cobalt-orb",
+  "number": 18,
+  "name": "Cobalt orb",
+  "category": "Glassmorphism",
+  "author": "JaydipPrajapati1910",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_big-horse-30.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_big-horse-30.html",
+      "sha256": "ad52aace20b194af54a00ab429bc1ae8d1836cd24edffdbfdccd9e360464193a"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Blue word and scattered discs are difficult to read",
+  "improvements": [
+    "Single sculpted luminous orb",
+    "White reading plane and pill shell",
+    "Orb rolls while body depresses"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "glassmorphism, animation, blue, button, circle "
+}

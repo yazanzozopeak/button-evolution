@@ -1,0 +1,39 @@
+{
+  "id": "013-liquid-bloom",
+  "number": 13,
+  "name": "Liquid bloom",
+  "category": "Glassmorphism",
+  "author": "Lakshay-art",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Lakshay-art_nice-insect-63.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Lakshay-art_nice-insect-63.html",
+      "sha256": "ddb4d377ae3d56be1e7f216cf1c69ab16e30f650fa20671c0b84b4a90c8536bb"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Oversized blurred multi-layer stack is awkward in compact UI",
+  "improvements": [
+    "Compact multi-source liquid lens",
+    "Sculpted inner border/reflection",
+    "Dark stable typography and press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "material design, neumorphism, glassmorphism, 3d, button, rounded, glow, creative "
+}

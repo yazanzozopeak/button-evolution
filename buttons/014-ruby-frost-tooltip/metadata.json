@@ -1,0 +1,39 @@
+{
+  "id": "014-ruby-frost-tooltip",
+  "number": 14,
+  "name": "Ruby frost tooltip",
+  "category": "Glassmorphism",
+  "author": "bociKond",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/bociKond_tidy-panda-85.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/bociKond_tidy-panda-85.html",
+      "sha256": "3f14a22f98535e4ae474a5fb42ad2edd8c88691ce0db01efb51b5702450a9f7c"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Dashed outer border looks like a placeholder; tooltip hover-dependent",
+  "improvements": [
+    "Layered ruby glass and inset seam",
+    "Persistent question badge",
+    "Badge lift and inset pressure"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "tooltip, button, hover, click, transition, hover effect, transparent, dashed "
+}

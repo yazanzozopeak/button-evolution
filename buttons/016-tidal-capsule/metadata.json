@@ -1,0 +1,39 @@
+{
+  "id": "016-tidal-capsule",
+  "number": 16,
+  "name": "Tidal capsule",
+  "category": "Glassmorphism",
+  "author": "VashonG",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_hot-baboon-9.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_hot-baboon-9.html",
+      "sha256": "9cea91cbce679787293b15396112fee0d4d7ecc89e1e5aba246b1fa64c9c496b"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Glowing hinge beneath low-opacity film, label tracks on hover",
+  "improvements": [
+    "Layered tidal underglow",
+    "Lens-arrow independent of text",
+    "Glow and arrow travel without reflow"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "glassmorphism, button, glow "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "017-smoked-prism",
+  "number": 17,
+  "name": "Smoked prism",
+  "category": "Glassmorphism",
+  "author": "elijahgummer",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_short-bird-25.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_short-bird-25.html",
+      "sha256": "ecdc63798e11f89ae5a03dc85d05ffe3036dd096a2e18af5126f16812baee7fa"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Static split gray strip obscures shimmer",
+  "improvements": [
+    "Oblique smoked-glass corners",
+    "Continuous traveling specular highlight",
+    "Stable white label and darker pressure plane"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "glassmorphism, animation, black, button, hover effect, shimmer "
+}

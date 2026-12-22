@@ -1,0 +1,188 @@
+{
+  "batch": 2,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "011-sapphire-lens",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 146.421875,
+          "height": 65,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 119.578125,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "012-charge-chamber",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 203.421875,
+          "height": 52,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 163.421875,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "013-liquid-bloom",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 335,
+          "height": 110,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 218,
+          "height": 66,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "014-ruby-frost-tooltip",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 146.9375,
+          "height": 47,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 167.15625,
+          "height": 48,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "015-ice-tile",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 90,
+          "height": 90,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 104,
+          "height": 92,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "016-tidal-capsule",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 155,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 170.984375,
+          "height": 53,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "017-smoked-prism",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 174.359375,
+          "height": 52,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 139.921875,
+          "height": 49,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "018-cobalt-orb",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 160,
+          "height": 55,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 125.578125,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "019-aqua-aperture",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 181.40625,
+          "height": 58,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 164.609375,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "020-crystal-cell",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 200,
+          "height": 60,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 143.140625,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}
