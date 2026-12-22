@@ -1,0 +1,39 @@
+{
+  "id": "086-origami-hinge",
+  "number": 86,
+  "name": "Origami hinge",
+  "category": "Experimental & Creative",
+  "author": "misaraadel",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/misaraadel_dry-cow-55.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/misaraadel_dry-cow-55.html",
+      "sha256": "fe9acadb0c2c73a79ada36ab2a1f397dcee5d14e71249d71531be78742002334"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Dark rounded shape relies on changing decoration rather than a clear tactile hinge",
+  "improvements": [
+    "Black asymmetrical origami silhouette and fitted folded corner",
+    "Distinct paper facets with a measurable 3D fold",
+    "Pressed crease and stable, centered high-contrast label"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, creative, 3d button, css animation, hover idea "
+}

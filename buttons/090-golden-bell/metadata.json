@@ -1,0 +1,39 @@
+{
+  "id": "090-golden-bell",
+  "number": 90,
+  "name": "Golden bell",
+  "category": "Experimental & Creative",
+  "author": "gharsh11032000",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_foolish-sloth-90.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_foolish-sloth-90.html",
+      "sha256": "73be1ffae0f829d5bfdb85b6870d48d94512906430867c58ae8876b5d1d1f2bb"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Gold outline and expanding fill give weak affordance and no selected state",
+  "improvements": [
+    "Bronze-plated case and independent CSS bell silhouette",
+    "Bell swings only on interaction, reduced-motion remains supported",
+    "Local aria-pressed toggle replaces ambiguous subscription feedback"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, hover effect, cool btn "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "084-embossed-slate",
+  "number": 84,
+  "name": "Embossed slate",
+  "category": "Experimental & Creative",
+  "author": "Rodrypaladin",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_smart-puma-20.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_smart-puma-20.html",
+      "sha256": "94415090ea788a95cd748657c142c58f68e2624a04dffc8989052682c5bafad4"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Dark engraving lacks usable text contrast, and active state resizes the control",
+  "improvements": [
+    "High-contrast machined slate face with readable embossed label",
+    "Recessed engraved rim and polished edge",
+    "Relief reverses on press without resizing the button"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "simple, animation, minimalist, black, button, creative, hover effect, click animation "
+}

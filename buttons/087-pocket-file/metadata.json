@@ -1,0 +1,39 @@
+{
+  "id": "087-pocket-file",
+  "number": 87,
+  "name": "Pocket file",
+  "category": "Experimental & Creative",
+  "author": "simontheonlyone",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/simontheonlyone_happy-baboon-60.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/simontheonlyone_happy-baboon-60.html",
+      "sha256": "c7bfd4169844b4880f8227eb9f2474f1d74353a2e8469022171fbda333892045"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Square folder tile keeps its text separate from the graphic and takes extra space",
+  "improvements": [
+    "Compact warm manila folder silhouette with true tab",
+    "Document and folder front rendered as distinct CSS surfaces",
+    "Document lifts within the icon compartment and settles on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": ""
+}

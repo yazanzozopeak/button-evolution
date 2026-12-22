@@ -1,0 +1,39 @@
+{
+  "id": "089-holographic-fold",
+  "number": 89,
+  "name": "Holographic fold",
+  "category": "Experimental & Creative",
+  "author": "mayurd8862",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_itchy-elephant-78.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_itchy-elephant-78.html",
+      "sha256": "ded106dbaacf7b03dc35da614f3245424f01f45e9e77159b58fa3ee732868ca3"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "The flat pink-to-blue gradient uses a heavy text shadow for contrast",
+  "improvements": [
+    "Opalescent surface uses a folded triangle instead of a single gradient",
+    "Dark text remains readable without hard shadow",
+    "Iridescent facets move on hover and collapse on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, cool btn "
+}

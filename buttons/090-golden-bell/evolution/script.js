@@ -1,0 +1,1 @@
+const b=document.querySelector(".be-090-golden-bell");b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{const t=b.getAttribute("aria-pressed")==="true";b.setAttribute("aria-pressed",String(!t));b.querySelector(".be-label").textContent=t?"Subscribe":"Subscribed";});

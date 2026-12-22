@@ -1,0 +1,39 @@
+{
+  "id": "088-sunbeam-wink",
+  "number": 88,
+  "name": "Sunbeam wink",
+  "category": "Experimental & Creative",
+  "author": "kevkevkevin",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/kevkevkevin_tall-horse-10.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/kevkevkevin_tall-horse-10.html",
+      "sha256": "2d3af4e55fdfd2d60b1e03f33e7b5052b2314d064de0ce1df6d81559b66c35e9"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Unbounded diffuse shadow and emoji glyph give inconsistent visual expression",
+  "improvements": [
+    "Warm yellow sunface medallion with CSS-drawn eyes",
+    "Ribbed sunny highlight and precisely bounded elevation",
+    "A gentle wink on hover and flattened expression on touch"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, creative "
+}

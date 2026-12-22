@@ -1,0 +1,188 @@
+{
+  "batch": 9,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "081-heart-keepsake",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 80,
+          "height": 80,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 137.171875,
+          "height": 60,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "082-chromatic-signature",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 165.375,
+          "height": 68,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 159.375,
+          "height": 59,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "083-paper-cascade",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 161.328125,
+          "height": 57,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 137.95403289794922,
+          "height": 65.23711395263672,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "084-embossed-slate",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 157.71875,
+          "height": 63,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 144.671875,
+          "height": 57,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "085-peek-orbit",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 155.796875,
+          "height": 55,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 158.796875,
+          "height": 58,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "086-origami-hinge",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 168,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 160.796875,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "087-pocket-file",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 70.65625,
+          "height": 70.65625,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 116.953125,
+          "height": 58,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "088-sunbeam-wink",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 196.46875,
+          "height": 60,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 162.984375,
+          "height": 60,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "089-holographic-fold",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 104.765625,
+          "height": 42.59375,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 138.515625,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "090-golden-bell",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 139.03125,
+          "height": 45,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 151.375,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}

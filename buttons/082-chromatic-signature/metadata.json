@@ -1,0 +1,39 @@
+{
+  "id": "082-chromatic-signature",
+  "number": 82,
+  "name": "Chromatic signature",
+  "category": "Experimental & Creative",
+  "author": "MikeAndrewDesigner",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MikeAndrewDesigner_evil-snake-57.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MikeAndrewDesigner_evil-snake-57.html",
+      "sha256": "5a39646c93b8db6cdcf1e4c67f4a296b91d63560b4d6e0ba951519955b2e6be6"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin gradient text and uneven bold treatment dilute the signature",
+  "improvements": [
+    "Inset prism badge renders the spectrum as a material instead of tiny text",
+    "Spectral baseline and restrained typography organize the mark",
+    "Prism rotates on hover and the baseline recedes on press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "button, creative, cool btn "
+}
