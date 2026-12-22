@@ -1,0 +1,39 @@
+{
+  "id": "037-sunset-ribbon",
+  "number": 37,
+  "name": "Sunset ribbon",
+  "category": "Gradient & Mesh",
+  "author": "adamgiebl",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_soft-gecko-85.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_soft-gecko-85.html",
+      "sha256": "587fdd8594ed675c3f547cbed84a9b3117ef458e50a3b0d8d15fa96f3103835e"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Pastel oval has generic shape and white on yellow is weak",
+  "improvements": [
+    "Diagonal ribbon edges",
+    "Anchored sun and twilight material",
+    "Lower highlight expands independently"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "flashy, pink, gradient, button "
+}

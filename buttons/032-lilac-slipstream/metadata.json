@@ -1,0 +1,39 @@
+{
+  "id": "032-lilac-slipstream",
+  "number": 32,
+  "name": "Lilac slipstream",
+  "category": "Gradient & Mesh",
+  "author": "deepak16375",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/deepak16375_ugly-crab-3.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/deepak16375_ugly-crab-3.html",
+      "sha256": "be57cbadc3d54c3f54c485e20a027b4443b08a392cef3e78ae81967ecc2bafa8"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Blue resting rectangle hides its gradients",
+  "improvements": [
+    "Sky mesh has three anchor points",
+    "Tapered base and sidewall",
+    "Single traveling slipstream"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "gradient, button, animated, gradients, hover effect, hoverme, hover button "
+}

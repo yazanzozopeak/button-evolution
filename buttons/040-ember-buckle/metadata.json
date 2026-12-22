@@ -1,0 +1,39 @@
+{
+  "id": "040-ember-buckle",
+  "number": 40,
+  "name": "Ember buckle",
+  "category": "Gradient & Mesh",
+  "author": "virus231",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/virus231_fat-mouse-84.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/virus231_fat-mouse-84.html",
+      "sha256": "7e00dd4fd60ab8323a8676a5b3d971d2b1d5018e306aa55071fe6b77e634f515"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Ordinary glossy orange rounded bar",
+  "improvements": [
+    "Clipped buckle silhouette",
+    "Recessed metal side channels",
+    "Forged base physical press"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "button, gradients, hover effect, advanced "
+}

@@ -1,0 +1,39 @@
+{
+  "id": "039-mint-dispatch",
+  "number": 39,
+  "name": "Mint dispatch",
+  "category": "Gradient & Mesh",
+  "author": "vinodjangid07",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_new-mole-80.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_new-mole-80.html",
+      "sha256": "6bedff1b27b50de38478ae59d10e2e12948c88f33042f6c036a0da7c4638d9f8"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Thin white text and tiny glyph lack message recognition",
+  "improvements": [
+    "Envelope with distinct fitted shell",
+    "Dark typography on specific mint source",
+    "Coherent envelope lift and recessed state"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "gradient, button, message, hover effect "
+}

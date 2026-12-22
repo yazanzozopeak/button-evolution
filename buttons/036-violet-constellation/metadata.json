@@ -1,0 +1,39 @@
+{
+  "id": "036-violet-constellation",
+  "number": 36,
+  "name": "Violet constellation",
+  "category": "Gradient & Mesh",
+  "author": "AlimurtuzaCodes",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AlimurtuzaCodes_average-liger-0.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AlimurtuzaCodes_average-liger-0.html",
+      "sha256": "fb45f5b95c2b6c4a3719f9df9ebdf75e0800faa652ca1e22c71286f030d3479b"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Muted stars and text resemble disabled action",
+  "improvements": [
+    "Cut corner constellation",
+    "Independent star hierarchy",
+    "Tactile compression with stable label"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "gradient, button, stars, css effect, css button, generate "
+}

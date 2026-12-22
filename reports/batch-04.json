@@ -1,0 +1,188 @@
+{
+  "batch": 4,
+  "count": 10,
+  "browser": "Chromium local",
+  "tests": [
+    {
+      "id": "031-spectrum-bevel",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 132.875,
+          "height": 52.875,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 136.984375,
+          "height": 54,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "032-lilac-slipstream",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 147.140625,
+          "height": 52,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 142.65625,
+          "height": 53,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "033-spectral-slot",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 140,
+          "height": 40,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 114.796875,
+          "height": 45,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "034-botanical-current",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 196.09375,
+          "height": 56.375,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 207.21875,
+          "height": 56,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "035-chromatic-tile",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 180,
+          "height": 50,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 131.859375,
+          "height": 52,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "036-violet-constellation",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 200,
+          "height": 66.65625,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 147.03125,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "037-sunset-ribbon",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 144,
+          "height": 54,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 123.046875,
+          "height": 53,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "038-coal-pearl",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 100.53125,
+          "height": 39,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 122.296875,
+          "height": 50,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "039-mint-dispatch",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 180,
+          "height": 45,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 148.796875,
+          "height": 48,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    },
+    {
+      "id": "040-ember-buckle",
+      "metrics": [
+        {
+          "version": "original",
+          "width": 136.046875,
+          "height": 44,
+          "rendered": true
+        },
+        {
+          "version": "evolution",
+          "width": 125.046875,
+          "height": 51,
+          "rendered": true
+        }
+      ],
+      "interaction": "hover/active/focus/reduced-motion/target verified"
+    }
+  ],
+  "manual_visual_review": "See contact sheet and per-item comparison.webp"
+}

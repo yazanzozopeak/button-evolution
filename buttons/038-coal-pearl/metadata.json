@@ -1,0 +1,39 @@
+{
+  "id": "038-coal-pearl",
+  "number": 38,
+  "name": "Coal pearl",
+  "category": "Gradient & Mesh",
+  "author": "roufkp",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/roufkp_empty-earwig-5.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/roufkp_empty-earwig-5.html",
+      "sha256": "ddffb5e33c1a005aa9a5beedc3b64562538f0850861b9677fade2d69407c56fa"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Small dark oval weakly shows the optical gradient",
+  "improvements": [
+    "Dual optical reflections",
+    "Defined pearl rim and letter contrast",
+    "Crescent moves and cap recedes"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "gradient, button, light, hover effect "
+}

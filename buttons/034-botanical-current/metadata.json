@@ -1,0 +1,39 @@
+{
+  "id": "034-botanical-current",
+  "number": 34,
+  "name": "Botanical current",
+  "category": "Gradient & Mesh",
+  "author": "JaydipPrajapati1910",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_lazy-mouse-44.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_lazy-mouse-44.html",
+      "sha256": "1250b25eb5eaae41b7efb253a26e6a7f381881a4e849017b8206a9bd656f6f21"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Gradient letters dim against the charcoal plane",
+  "improvements": [
+    "Leaf-shaped profile",
+    "Distinct gradient leaf emblem",
+    "Leaf turns and shell recedes"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#e7e8ed",
+  "original_tags": "gradient, button, gradients, css "
+}

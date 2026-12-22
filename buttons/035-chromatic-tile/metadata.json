@@ -1,0 +1,39 @@
+{
+  "id": "035-chromatic-tile",
+  "number": 35,
+  "name": "Chromatic tile",
+  "category": "Gradient & Mesh",
+  "author": "htwarriors108",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/htwarriors108_lazy-owl-9.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/htwarriors108_lazy-owl-9.html",
+      "sha256": "5d295fd3a61152037522736476d40280458da0337c6d8e69032111ea8d88b4bc"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Huge rainbow background obscures the actual small action",
+  "improvements": [
+    "Gradient confined to a solid tile",
+    "Three-anchor mesh and inset reading pane",
+    "Raised plinth travels"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "gradient, button, animated, colorful, hover effect, click effect, click animation, box-shadow, multicolor "
+}

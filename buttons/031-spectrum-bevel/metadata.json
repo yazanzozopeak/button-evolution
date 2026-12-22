@@ -1,0 +1,39 @@
+{
+  "id": "031-spectrum-bevel",
+  "number": 31,
+  "name": "Spectrum bevel",
+  "category": "Gradient & Mesh",
+  "author": "Spacious74",
+  "source_repository": "uiverse-io/galaxy",
+  "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_horrible-horse-4.html",
+  "license": "MIT",
+  "source_files": [
+    {
+      "path": "original/source.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_horrible-horse-4.html",
+      "sha256": "53963c4c1424d8174f315afd863e85a787d4828e801e773bb8c31d049d4e01d8"
+    }
+  ],
+  "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+  "original_weaknesses": "Ordinary rainbow frame has little character beyond color",
+  "improvements": [
+    "Alternating bevel geometry",
+    "Localized gradient mesh appears beneath label",
+    "Depth and controlled highlight"
+  ],
+  "skills": [
+    "Anthropic frontend-design",
+    "critique",
+    "bolder",
+    "animate",
+    "delight",
+    "colorize",
+    "polish",
+    "audit",
+    "adapt",
+    "optimize"
+  ],
+  "background": "#191b28",
+  "original_tags": "minimalist, gradient, button, hover, dark, gradients, border, click effect "
+}
