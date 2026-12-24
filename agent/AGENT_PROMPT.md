@@ -37,6 +37,8 @@ Use `agent/scripts/design_wizard.py` (or the scoring weights in `agent/questions
 
 Templates 11–30 are also available; see the folder names in `templates/` and the weights in `agent/questions.json`.
 
+Use a new output directory by default. Only use `--force` after the owner approves replacement of an unchanged, manifest-verified wizard output. The old directory is preserved as a backup. Never delete or overwrite edited or legacy projects.
+
 Run the wizard non-interactively to pull and customize the template:
 ```bash
 python3 agent/scripts/design_wizard.py \
