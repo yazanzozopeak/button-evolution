@@ -20,7 +20,7 @@ Ask the questions defined in `agent/questions.json` concisely (group them in 1�
 ---
 
 ## Step 2: Select & Pull the Matching Template (سحب التصميم المناسب)
-Use `agent/scripts/design_wizard.py` (or the scoring weights in `agent/questions.json`) to pick the best template out of the 10 available systems:
+Use `agent/scripts/design_wizard.py` (or the scoring weights in `agent/questions.json`) to pick the best template out of the 30 available systems:
 
 | Template Folder | Category | Best For |
 |---|---|---|
@@ -34,6 +34,10 @@ Use `agent/scripts/design_wizard.py` (or the scoring weights in `agent/questions
 | `templates/08-cyberpunk-gaming` | Cyberpunk & Gaming | Esports, gaming communities, tactical HUDs (Dark) |
 | `templates/09-experimental-creative` | Experimental & Creative | Art galleries, zines, avant-garde studios (Light) |
 | `templates/10-modern-saas` | Modern SaaS | B2B SaaS, analytics, enterprise workspaces (Light) |
+
+Templates 11–30 are also available; see the folder names in `templates/` and the weights in `agent/questions.json`.
+
+Use a new output directory by default. Only use `--force` after the owner approves replacement of an unchanged, manifest-verified wizard output. The old directory is preserved as a backup. Never delete or overwrite edited or legacy projects.
 
 Run the wizard non-interactively to pull and customize the template:
 ```bash

@@ -11,10 +11,14 @@ Interactive & non-interactive CLI tool that:
 """
 
 import argparse
+import html
+import hashlib
 import json
 import re
 import shutil
 import sys
+import tempfile
+import unicodedata
 from pathlib import Path
 
 AGENT_DIR = Path(__file__).resolve().parent.parent
@@ -48,8 +52,117 @@ def score_templates(answers, q_data):
 
 
 def slugify(text):
-    s = re.sub(r"[^a-zA-Z0-9]+", "-", text.strip().lower()).strip("-")
-    return s or "my-website"
+    # Keep letters, marks and digits of any script, so Arabic names stay distinct.
+    kept = "".join(c if unicodedata.category(c)[0] in "LMN" else " " for c in text.lower())
+    return "-".join(kept.split()) or "my-website"
+
+
+MANIFEST_NAME = ".button-evolution-wizard.json"
+MANIFEST_VERSION = 1
+
+
+def absolute_output(path):
+    """Resolve neither the requested directory nor its parents through symlinks."""
+    path = Path(path).expanduser().absolute()
+    if ".." in path.parts:
+        raise SystemExit("Output path cannot contain '..'.")
+    for part in (path, *path.parents):
+        if part.is_symlink():
+            raise SystemExit(f"Output path contains a symbolic link: {part}")
+    return path
+
+
+def output_inventory(root):
+    inventory = {}
+    for path in sorted(root.rglob("*")):
+        name = path.relative_to(root).as_posix()
+        if name == MANIFEST_NAME:
+            continue
+        if path.is_symlink():
+            raise SystemExit(f"Refusing symbolic link in generated site: {path}")
+        if path.is_dir():
+            inventory[name] = "directory"
+        elif path.is_file():
+            digest = hashlib.sha256()
+            with path.open("rb") as stream:
+                for chunk in iter(lambda: stream.read(65536), b""):
+                    digest.update(chunk)
+            inventory[name] = "sha256:" + digest.hexdigest()
+        else:
+            raise SystemExit(f"Refusing unusual file in generated site: {path}")
+    return inventory
+
+
+def write_manifest(root, template_slug):
+    manifest = {
+        "generator": "button-evolution-design-wizard",
+        "version": MANIFEST_VERSION,
+        "template": template_slug,
+        "files": output_inventory(root),
+    }
+    (root / MANIFEST_NAME).write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+
+
+def check_output_dir(out_path, force, images=()):
+    """Only replace an unchanged, verifiably generated site, never user folders."""
+    out_path = absolute_output(out_path)
+    for protected in (REPO_ROOT, Path.cwd().resolve(), Path.home().resolve()):
+        if out_path == protected or out_path in protected.parents:
+            raise SystemExit(f"Refusing to use {out_path} as output directory.")
+    for sources in (TEMPLATES_DIR, REPO_ROOT / "templates-ar", AGENT_DIR, REPO_ROOT / ".git"):
+        if out_path == sources or sources in out_path.parents:
+            raise SystemExit("Output directory cannot be inside source or Git directories.")
+    for image in images:
+        path = Path(image).expanduser().resolve()
+        if not path.is_file():
+            raise SystemExit(f"Image not found: {path}")
+        if out_path in path.parents:
+            raise SystemExit(f"Image is inside the output directory: {path}")
+    if not out_path.exists():
+        return
+    if not out_path.is_dir():
+        raise SystemExit(f"{out_path} is not a directory.")
+    if not any(out_path.iterdir()):
+        return
+    marker = out_path / MANIFEST_NAME
+    if not force or marker.is_symlink() or not marker.is_file():
+        raise SystemExit(f"{out_path} is not empty. Choose a new --out; --force requires a wizard manifest.")
+    try:
+        manifest = json.loads(marker.read_text(encoding="utf-8"))
+        valid = (
+            isinstance(manifest, dict)
+            and manifest.get("generator") == "button-evolution-design-wizard"
+            and manifest.get("version") == MANIFEST_VERSION
+            and manifest.get("template") in ALL_TEMPLATES
+            and manifest.get("files") == output_inventory(out_path)
+        )
+    except (OSError, ValueError, UnicodeError):
+        valid = False
+    if not valid:
+        raise SystemExit(f"{out_path} is not an unchanged wizard output. Choose a new --out.")
+
+
+def publish_output(staged_site, out_path, force, images):
+    """Publish the staged result, retaining the entire previous directory."""
+    check_output_dir(out_path, force, images)
+    backup = None
+    if out_path.exists():
+        backup_root = Path(tempfile.mkdtemp(prefix=f".{out_path.name}-backup-", dir=out_path.parent))
+        backup = backup_root / "site"
+        out_path.rename(backup)
+    try:
+        staged_site.rename(out_path)
+    except BaseException:
+        if backup is not None:
+            if not out_path.exists() and not out_path.is_symlink():
+                backup.rename(out_path)
+            else:
+                print(f"Previous output preserved at {backup}", file=sys.stderr)
+        raise
+    if backup is not None:
+        print(f"Previous output preserved at {backup}", file=sys.stderr)
 
 
 def ask_interactive(q_data, lang="ar"):
@@ -98,19 +211,29 @@ def apply_customizations(
     hero_image=None,
     login_image=None,
     card_images=None,
+    force=False,
 ):
+    if template_slug not in ALL_TEMPLATES:
+        raise ValueError(f"Unknown template: {template_slug}")
     src_dir = TEMPLATES_DIR / template_slug
-    if not src_dir.exists():
-        raise FileNotFoundError(f"Template directory not found: {src_dir}")
+    out_path = absolute_output(out_dir)
+    images = [p for p in (hero_image, login_image, *(card_images or [])) if p]
+    check_output_dir(out_path, force, images)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=f".{out_path.name}-staging-", dir=out_path.parent) as temporary:
+        staged_site = Path(temporary) / "site"
+        shutil.copytree(src_dir, staged_site)
+        cfg = customize_site(staged_site, answers, hero_image, login_image, card_images)
+        write_manifest(staged_site, template_slug)
+        publish_output(staged_site, out_path, force, images)
+    return out_path, cfg
 
-    out_path = Path(out_dir).resolve()
-    if out_path.exists():
-        shutil.rmtree(out_path)
-    shutil.copytree(src_dir, out_path)
 
+def customize_site(out_path, answers, hero_image, login_image, card_images):
     cfg_path = out_path / "site-config.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
 
+    original_brand = cfg.get("brandName", "")
     if answers.get("brand_name"):
         cfg["brandName"] = answers["brand_name"].strip()
     if answers.get("hero_title"):
@@ -121,7 +244,7 @@ def apply_customizations(
         cfg["dir"] = answers["direction"]
     if answers.get("accent_color"):
         accent = answers["accent_color"].strip()
-        if re.match(r"^#[0-9a-fA-F]{3,8}$", accent):
+        if re.match(r"^#(?:[0-9a-fA-F]{3,4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$", accent):
             cfg.setdefault("colors", {})["--accent"] = accent
 
     images_dir = out_path / "assets" / "images"
@@ -145,19 +268,23 @@ def apply_customizations(
         text = html_file.read_text(encoding="utf-8")
         if cfg["dir"] == "rtl":
             text = text.replace('lang="en" dir="ltr"', 'lang="ar" dir="rtl"')
-        if answers.get("brand_name"):
-            brand = answers["brand_name"].strip()
+        if answers.get("brand_name") and original_brand:
+            # Swap only the brand: it sits before or after the dash depending on the page.
+            new_brand = html.escape(cfg["brandName"])
             text = re.sub(
-                r"(<title>[^<]*—\s*)([^<]+)(</title>)",
-                lambda m: f"{m.group(1)}{brand}{m.group(3)}",
+                r"(<title>)(.*?)(</title>)",
+                lambda m: m.group(1)
+                + m.group(2).replace(html.escape(original_brand), new_brand)
+                + m.group(3),
                 text,
                 count=1,
             )
         # Remove relative link back to ../index.html for standalone project clarity
-        text = text.replace('href="../index.html">All 10 Templates</a>', 'href="cards.html">UI Kit</a>')
+        text = re.sub(r'href="../index\.html">All (?:10|30) Templates</a>',
+                      'href="cards.html">UI Kit</a>', text)
         html_file.write_text(text, encoding="utf-8")
 
-    return out_path, cfg
+    return cfg
 
 
 def main():
@@ -169,6 +296,7 @@ def main():
     parser.add_argument("--hero-image", help="Path to custom hero image")
     parser.add_argument("--login-image", help="Path to custom login showcase image")
     parser.add_argument("--card-images", nargs="*", help="Paths to up to 6 custom card images")
+    parser.add_argument("--force", action="store_true", help="Replace an unchanged wizard-generated site, preserving the previous directory as a backup")
     args = parser.parse_args()
 
     q_data = load_questions()
@@ -188,6 +316,7 @@ def main():
         hero_image=args.hero_image,
         login_image=args.login_image,
         card_images=args.card_images,
+        force=args.force,
     )
 
     summary = {
